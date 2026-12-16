@@ -6,7 +6,7 @@ A responsive, web-based **Smart Library Management System** built using **HTML5*
 
 ## 🔗 Live Demo
 
-👉 **Check out the live application here:** [Smart Library Management System Live](https://YOUR-USERNAME.github.io/Smart-Library-Management-System/)
+👉 **Check out the live application here:** [Smart Library Management System Live]( https://vibodhalakshan2004-maker.github.io/smart-library-management-system/)
 ---
 
 ## 📸 Screenshots
