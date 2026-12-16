@@ -83,18 +83,6 @@ To make your Live Demo link active:
 4. Select your `main` branch and `/ (root)` folder, then click **Save**.
 5. Wait a minute for GitHub to build your site, copy the live URL, and update the link at the top of this `README.md`.
 
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are always welcome! 
-1. Fork the project.
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`).
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
-4. Push to the branch (`git push origin feature/AmazingFeature`).
-5. Open a Pull Request.
-
----
 
 ## 📄 License
 
