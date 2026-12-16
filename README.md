@@ -7,9 +7,6 @@ A responsive, web-based **Smart Library Management System** built using **HTML5*
 ## 🔗 Live Demo
 
 👉 **Check out the live application here:** [Smart Library Management System Live](https://YOUR-USERNAME.github.io/Smart-Library-Management-System/)
-
-*(Note: Replace `YOUR-USERNAME` with your actual GitHub username once deployed via GitHub Pages.)*
-
 ---
 
 ## 📸 Screenshots
